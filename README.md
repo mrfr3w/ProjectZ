@@ -21,7 +21,7 @@ Shoot. Survive. Don't let chainsaw-wielding zombies bite your head off.
 HTML, CSS, JS, Three.js. No React, no bundlers, no bullshit.
 
 ## 👥 Who's to blame
-*   **Idea, testing, debugging:** RuFrew (11 years old).
+*   **Idea, testing, debugging:** RuFrew
 *   **Code:** Qwen4-Max.
 
 ## 📜 License
